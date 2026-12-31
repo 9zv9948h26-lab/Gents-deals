@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gents Deals PK – men's brands, sales, COD</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eef2f7;--sf:#fff;--ink:#1b2a41;--mute:#5b6b82;--line:#d5dde8;--ac:#0f766e;--aci:#fff;--ok:#0f7a45;--bad:#b42318;--hl:#f2c14e;--hli:#2b2100;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a26;--sf:#1b2635;--ink:#e8eef7;--mute:#9fb0c6;--line:#2c3b50;--ac:#2dd4bf;--aci:#06201d;--ok:#4ade80;--bad:#f87171}}
+:root[data-theme="dark"]{--bg:#121a26;--sf:#1b2635;--ink:#e8eef7;--mute:#9fb0c6;--line:#2c3b50;--ac:#2dd4bf;--aci:#06201d;--ok:#4ade80;--bad:#f87171}
+*{box-sizing:border-box}html,body{margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "DM Sans",system-ui,sans-serif;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,.hd{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 14px 8px}
+h1{font-size:1.45rem;margin:0 0 8px}
+main{padding:0 14px;max-width:640px;margin:0 auto}
+header{max-width:640px;margin:0 auto}
+input,select{width:100%;font:inherit;color:var(--ink);background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:10px}
+button{font:inherit;color:var(--ink);background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer}
+button.pri{background:var(--ac);color:var(--aci);border-color:var(--ac);font-weight:700}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
+.chips button{white-space:nowrap;border-radius:20px;padding:6px 12px;font-size:.9rem}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{font-size:.85rem;color:var(--mute);background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.nm{font-weight:700;font-size:1.05rem}
+.cats{color:var(--mute);font-size:.85rem}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.t{font-size:.78rem;border:1px solid var(--line);border-radius:20px;padding:1px 9px;color:var(--mute)}
+.t.y{color:var(--ok);border-color:var(--ok);font-weight:700}
+.t.s{background:var(--hl);color:var(--hli);border-color:var(--hl);font-weight:700}
+.sale{margin-top:8px;font-size:.92rem}
+.ed{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;display:grid;gap:8px}
+label{font-size:.82rem;color:var(--mute);display:block;margin-bottom:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hrow{display:flex;gap:10px;align-items:center}.hrow h1{margin:0;font-size:1.2rem;white-space:nowrap}.hrow input{flex:1;min-width:0}
+#chipwrap{max-width:640px;margin:0 auto;padding:0 14px}
+.ph{width:84px;height:104px;object-fit:cover;border-radius:8px;background:var(--bg);flex:none}
+.bd{width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.fv{border:0;background:none;font-size:1.5rem;line-height:1;padding:6px 0 0 8px;color:var(--bad);display:block;margin-left:auto}
+html,body{overscroll-behavior-y:contain}
+#thm,#lng{padding:8px 10px}
+.pn{border:0;background:none;font-size:1.3rem;line-height:1;padding:2px 6px;color:var(--ac)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.acts a,.sale a,a.opn{color:var(--ac);font-weight:700;padding:6px 2px}
+.cmp2 table{border-collapse:collapse;width:100%}
+.cmp2 th,.cmp2 td{border-top:1px solid var(--line);padding:6px;text-align:left;vertical-align:top;font-size:.9rem}
+.cmp2 td.win{background:var(--hl);color:var(--hli);font-weight:700}
+nav button{font-size:.8rem;padding:14px 2px}
+.occ{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.occ button{border-radius:12px;padding:12px 14px;font-weight:700}
+.occ button.on,.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wrapc{flex-wrap:wrap;overflow:visible}
+.t.bad{color:var(--bad);border-color:var(--bad);font-weight:700}
+.empty{text-align:center;color:var(--mute);padding:30px 10px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--sf);border-top:1px solid var(--line);display:flex;z-index:6;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;border-radius:0;background:none;padding:14px 4px;font-weight:700;color:var(--mute)}
+nav button.on{color:var(--ac);box-shadow:inset 0 3px 0 var(--ac)}
+.cmpr{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.cmpr:first-child{border-top:0}
+.cmpr.best{background:var(--hl);color:var(--hli);margin:0 -12px;padding:10px 12px;border-radius:8px}
+.cmpr.best .cats{color:var(--hli)}
+.big{font-size:1.25rem;font-weight:700;text-align:right}
+.toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow"><h1>Gents Deals PK</h1><input id="q" type="search" placeholder="Search" aria-label="Search"><button id="thm" aria-label="Change theme">◐</button><button id="lng" data-nt aria-label="Language">Ur</button></div>
+</header>
+<div id="chipwrap"><div class="chips" id="cats" aria-label="Categories"></div><div class="chips" id="flt" aria-label="Filters"></div></div>
+<main id="view"></main>
+<nav><button data-t="home" class="on">Home</button><button data-t="brands">Brands</button><button data-t="products">Products</button><button data-t="sales">Sales</button><button data-t="compare">Compare</button><button data-t="more">More</button></nav>
+<p class="note" style="margin:14px;text-align:center">Not affiliated with any brand. Brand names belong to their owners. <a href="privacy.html">Privacy policy</a></p>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+var CAT={K:'Kurta & shalwar kameez',U:'Unstitched',F:'Formal',C:'Casual & tees',D:'Denim',W:'Winter wear',B:'Wedding & sherwani',S:'Footwear'};
+// id, name, categories, cod ('yes' confirmed, 'usual' commonly offered, 'unk')
+var BR=[
+['outfitters','Outfitters','CDW','usual'],['breakout','Breakout','CDW','usual'],['cambridge','Cambridge','FCW','usual'],
+['bonanza','Bonanza Satrangi','KUCW','usual'],['j','J. (Junaid Jamshed)','KUFW','usual'],['gulahmed','Gul Ahmed (Ideas)','KUCW','usual'],
+['khaadi','Khaadi','KUC','usual'],['sapphire','Sapphire','KUC','usual'],['alkaram','Alkaram Studio','KUW','yes'],
+['edenrobe','Edenrobe','KCW','usual'],['cougar','Cougar','FCDW','usual'],['diners','Diners','FCWS','usual'],
+['charcoal','Charcoal','FC','usual'],['engine','Engine','CD','usual'],['furor','Furor','CD','usual'],['brumano','Brumano','FC','usual'],
+['almirah','Almirah','FC','unk'],['stoneage','Stoneage','CD','unk'],['nishat','Nishat Linen','KU','usual'],['sana','Sana Safinaz','KU','unk'],
+['bareeze','Bareeze Man','KB','unk'],['uniworth','Uniworth','FU','unk'],['amir','Amir Adnan','FB','unk'],['deepak','Deepak Perwani','B','unk'],
+['mnr','Mohsin Naveed Ranjha','B','unk'],['borjan','Borjan','S','usual'],['stylo','Stylo','S','usual'],['ndure','Ndure','S','usual'],
+['bata','Bata Pakistan','S','usual'],['hush','Hush Puppies Pakistan','S','unk'],['servis','Servis','S','usual'],['mtj','MTJ','K','unk'],['daraz','Daraz (marketplace)','KCS','yes']];
+var SEED={alkaram:{on:false,text:'11.11 sale: men’s items 20–45% off, started 6 Nov 2026. May have ended; check the site.'},
+cougar:{on:true,text:'Winter sale up to 50% off (reported 7 Dec 2026).'},
+edenrobe:{on:true,text:'Winter sale with deep discounts (reported this season; check the current percentage).'}};
+var ART=['White kurta','Kurta','Casual shirt','Shalwar kameez (stitched)','Unstitched suit','Polo shirt','Plain T-shirt','Formal dress shirt','Denim jeans','Hoodie','Winter jacket','Waistcoat','Sherwani','Sneakers','Formal shoes','Other'];
+var AS='18 Dec 2026',CG='https://www.cougar.com.pk/products/ps2541-cho';
+var PROD=[
+['outfitters','Polo Collar Pull-Over Shirt','Polo shirt',1790,3690,'17 May 2026','https://www.trendcompare.pk/products/outfitters-f0421-203',0],
+['outfitters','Quarter Zip-Up Polo Shirt','Polo shirt',4290,0,'10 Apr 2026','https://www.trendcompare.pk/products/outfitters-f1767-106',0],
+['cougar','Johnny Collar Polo (30% winter sale)','Polo shirt',2449,3499,AS,CG,0],
+['cougar','Relaxed Johnny Collar Polo (30% winter sale)','Polo shirt',2309,3299,AS,CG,0],
+['cougar','Striped Polo (30% winter sale)','Polo shirt',2799,3999,AS,CG,0],
+['cougar','Fine-Knit Polo (30% winter sale)','Polo shirt',3849,5499,AS,CG,0],
+['daraz','Fitted Black Contrast Raglan Polo','Polo shirt',3490,0,'date not shown','https://www.daraz.pk/products/fitted-black-contrast-raglan-polo-for-men-i1953996631.html',165],
+['mtj','Men Kurta Off White (100% cotton)','White kurta',4494,7490,'date not shown','https://mtjonline.com/collections/kurta',0],
+['alkaram','Blended kameez shalwar (about Rs 4,800, 11.11 sale)','Shalwar kameez (stitched)',4800,0,'6 Nov 2026','https://www.alkaramstudio.com/blogs/pages/11-11-sale-mens-clothing-the-kurtas-suits-and-waistcoats-worth-buying',0]];
+var FDS={cougar:['cond','on prepaid orders']};
+var KEY='gentsdeals-v2',S={b:{},p:{},art:[],pr:[]};
+try{var r=localStorage.getItem(KEY);if(r){var d=JSON.parse(r);if(d&&d.b)S=d}}catch(e){}
+BR.forEach(function(b){if(!S.b[b[0]])S.b[b[0]]={sale:SEED[b[0]]||{on:false,text:''},fd:(FDS[b[0]]||['unk',''])[0],fdText:(FDS[b[0]]||['unk',''])[1],cod:b[3],codNote:''}});
+S.art=S.art||[];S.p=S.p||{};S.pr=S.pr||[];S.fav=S.fav||{};S.lang=S.lang||'';S.size=S.size||'';S.shoe=S.shoe||'';S.hb=S.hb||0;S.pin=S.pin||{};S.rv=S.rv||[];S.theme=S.theme||'';
+var LST=[],LDATE='',lim=50,pbr='',psort='low',NEWD='',pf={fav:0,sale:0,cod:0,real:0},cm=[],hm={occ:'',art:'',mode:'best',n:5,q:''},RPT=null,CUR=null,gf={open:0,who:'',occ:'',size:'',shoe:'',b:0},LISO='',SR=window.SpeechRecognition||window.webkitSpeechRecognition,calc=0,pmin=0,pmax=0,CT='',CT2='',CN={};var tab='home',cat='',fl={sale:0,fd:0,cod:0},open='',art=ART[0],pa='';
+var $=function(i){return document.getElementById(i)};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function rs(n){return 'Rs '+Math.round(n).toLocaleString('en-PK')}
+function toast(m){var t=$('toast');t.textContent=trs(m);t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('show')},1700)}
+function find(id){return BR.filter(function(b){return b[0]===id})[0]}
+function tags(id){var s=S.b[id],o=[];
+  if(s.sale.on)o.push('<span class="t s">On sale</span>');
+  o.push(s.fd==='yes'?'<span class="t y">Free delivery</span>':s.fd==='cond'?'<span class="t y">Free delivery'+(s.fdText?' ('+esc(s.fdText)+')':' on some orders')+'</span>':'<span class="t">Delivery fee unconfirmed</span>');
+  o.push(s.cod==='yes'?'<span class="t y">COD confirmed</span>':s.cod==='usual'?'<span class="t">COD usually offered</span>':s.cod==='no'?'<span class="t">No COD</span>':'<span class="t">COD unknown</span>');
+  return '<div class="tags">'+o.join('')+'</div>'}
+function pass(b){var s=S.b[b[0]],q=$('q').value.trim().toLowerCase();
+  if(q&&b[1].toLowerCase().indexOf(q)<0)return false;
+  if(cat&&b[2].indexOf(cat)<0)return false;
+  if(fl.sale&&!s.sale.on)return false;
+  if(fl.fd&&s.fd==='unk')return false;
+  if(fl.cod&&(s.cod==='unk'||s.cod==='no'))return false;return true}
+function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return 'hsl('+h+',45%,36%)'}
+function card(b){var s=S.b[b[0]],id=b[0],o=open===id;
+  var h='<div class="card" data-id="'+id+'"><div class="top"><div class="bd" style="background:'+hue(id)+'">'+esc(b[1].charAt(0))+'</div><div style="flex:1;min-width:0"><div class="nm hd">'+esc(b[1])+'</div><div class="cats">'+b[2].split('').map(function(c){return CAT[c]}).join(', ')+'</div></div><div style="display:flex;gap:4px;align-items:flex-start"><button class="pn" aria-label="Pin brand">'+(S.pin[id]?'★':'☆')+'</button><button class="ed-t" aria-expanded="'+o+'">'+(o?'Close':'Edit')+'</button></div></div>'+tags(id)+(CN[id]?'<div class="cats" style="margin-top:6px">'+CN[id].n+' products'+(CN[id].s?', '+CN[id].s+' on sale':'')+'</div>':'')+dcalc(id);
+  if(s.sale.on&&s.sale.text)h+='<div class="sale">'+esc(s.sale.text)+endTxt(s)+'</div>';
+  else if(s.sale.text)h+='<div class="sale cats">'+esc(s.sale.text)+'</div>';
+  if(o)h+='<div class="ed"><div class="row2"><div><label>Sale</label><select data-k="saleon"><option value="0"'+(s.sale.on?'':' selected')+'>No sale</option><option value="1"'+(s.sale.on?' selected':'')+'>On sale</option></select></div>'+
+   '<div><label>Free delivery</label><select data-k="fd"><option value="unk"'+(s.fd==='unk'?' selected':'')+'>Not sure</option><option value="yes"'+(s.fd==='yes'?' selected':'')+'>Always free</option><option value="cond"'+(s.fd==='cond'?' selected':'')+'>Free over a limit</option></select></div></div>'+
+   '<div><label>Sale details</label><input data-k="saletext" value="'+esc(s.sale.text)+'" placeholder="e.g. Flat 30% off, ends 31 Dec"></div>'+'<div><label>Sale ends (optional)</label><input type="date" data-k="saleend" value="'+esc(s.sale.end||'')+'"></div>'+
+   '<div class="row2"><div><label>Free delivery limit</label><input data-k="fdtext" value="'+esc(s.fdText)+'" placeholder="e.g. over Rs 3,000"></div>'+
+   '<div><label>Cash on delivery</label><select data-k="cod"><option value="unk"'+(s.cod==='unk'?' selected':'')+'>Not sure</option><option value="usual"'+(s.cod==='usual'?' selected':'')+'>Usually offered</option><option value="yes"'+(s.cod==='yes'?' selected':'')+'>Confirmed</option><option value="no"'+(s.cod==='no'?' selected':'')+'>Not offered</option></select></div></div>'+
+   '<a href="https://www.google.com/search?q='+encodeURIComponent(b[1]+' men sale free delivery')+'" target="_blank" rel="noopener noreferrer">Check current offers online</a></div>';
+  return h+'</div>'}
+function chips(){
+  $('cats').innerHTML='<button data-c="" class="'+(cat?'':'on')+'">All</button>'+Object.keys(CAT).map(function(k){return '<button data-c="'+k+'" class="'+(cat===k?'on':'')+'">'+CAT[k]+'</button>'}).join('');
+  $('flt').innerHTML=[['sale','On sale'],['fd','Free delivery'],['cod','COD']].map(function(f){return '<button data-f="'+f[0]+'" class="'+(fl[f[0]]?'on':'')+'">'+f[1]+'</button>'}).join('')}
+function fb(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copied')}catch(e){toast('Could not copy')}document.body.removeChild(a)}
+function copy(t){try{navigator.clipboard.writeText(t).then(function(){toast('Copied')},function(){fb(t)})}catch(e){fb(t)}}
+function applyTheme(){if(S.theme)document.documentElement.setAttribute('data-theme',S.theme);else document.documentElement.removeAttribute('data-theme')}
+function pinsort(a,b){return (S.pin[b[0]]?1:0)-(S.pin[a[0]]?1:0)}
+function cnts(){var o={};allP().forEach(function(p){var c=o[p[0]]||(o[p[0]]={n:0,s:0});c.n++;if(p[4]>p[3])c.s++});return o}
+function endTxt(s){if(!s.sale.end)return '';var d=Math.ceil((new Date(s.sale.end+'T23:59:59')-new Date())/864e5);return '<br><b>'+(d<0?'Sale ended':d===0?'Ends today':'Ends in '+d+(d===1?' day':' days'))+'</b>'}
+function dcalc(id){if(!calc)return '';var s=S.b[id];
+  if(s.fd==='yes')return '<div class="sale">Free delivery on your '+rs(calc)+' order</div>';
+  if(s.fd==='cond'){var lm=parseInt((s.fdText||'').replace(/[^0-9]/g,''),10);
+    if(lm)return calc>=lm?'<div class="sale">Free delivery on your '+rs(calc)+' order</div>':'<div class="sale cats">Add '+rs(lm-calc)+' more for free delivery</div>'}
+  return ''}
+function calcCard(){return '<div class="card"><label for="calc">Delivery check: my order total (Rs)</label><input id="calc" type="number" min="0" inputmode="numeric" value="'+(calc||'')+'" placeholder="e.g. 4000"></div>'}
+var TIPS='<div class="note"><b>Tips</b><br>Tap ☆ to pin a brand to the top. Tap Edit to mark its sale and free delivery. In Products, tap ♡ to save an item and Compare to line two up. Pull down to refresh.<br><button id="tipx" style="margin-top:6px">Got it</button></div>';
+function cpanel(){var all=allP(),ps=cm.map(function(k){return all.filter(function(p){return pkey(p)===k})[0]}).filter(Boolean);
+  if(!ps.length)return '';
+  if(ps.length<2)return '<div class="note">1 product picked. Tap Compare on another to line them up.</div>';
+  var lo=Math.min(ps[0][3],ps[1][3]);
+  function r(l,f){return '<tr><th scope="row">'+l+'</th>'+ps.map(function(p){return '<td'+(l==='Price'&&p[3]===lo?' class="win"':'')+'>'+f(p)+'</td>'}).join('')+'</tr>'}
+  CT2=ps.map(function(p){return find(p[0])[1]+' - '+p[1]+': '+rs(p[3])}).join('\n');
+  return '<div class="card cmp2"><div class="nm hd">Side by side</div><div style="overflow-x:auto"><table><tr><th></th>'+ps.map(function(p){return '<th scope="col">'+esc(p[1])+'</th>'}).join('')+'</tr>'+
+   r('Brand',function(p){return esc(find(p[0])[1])})+r('Price',function(p){return rs(p[3])})+
+   r('Discount',function(p){return p[4]>p[3]?Math.round(pct(p)*100)+'% off':'None'})+
+   r('Delivery',function(p){var s=S.b[p[0]];return s.fd==='yes'?'Free':s.fd==='cond'?'Free '+esc(s.fdText):p[7]?rs(p[7]):'Check site'})+
+   r('COD',function(p){var s=S.b[p[0]];return s.cod==='yes'?'Confirmed':s.cod==='usual'?'Usually':s.cod==='no'?'No':'Unknown'})+
+   r('Seen',function(p){return esc(p[5])})+'</table></div><div class="acts"><button id="cpy2">Copy as text</button><button id="clr2">Clear</button></div></div>'}
+function more(){var all=allP(),rv=S.rv.map(function(k){return all.filter(function(p){return pkey(p)===k})[0]}).filter(Boolean);
+  var h='<div class="card"><div class="nm hd">Recently viewed</div>'+(rv.length?rv.map(function(p){return '<div class="cmpr"><div><div class="nm">'+esc(p[1])+'</div><div class="cats">'+esc(find(p[0])[1])+'</div></div><div class="big">'+rs(p[3])+'</div>'+(p[6]?'<a class="opn" data-k="'+esc(pkey(p))+'" href="'+esc(p[6])+'" target="_blank" rel="noopener noreferrer">Open</a>':'<span></span>')+'</div>'}).join(''):'<div class="empty">Products you open will show up here.</div>')+'</div>';
+  h+=calCard()+digCard()+healthCard();
+  h+='<div class="card"><div class="nm hd">Backup and restore</div><div class="ed"><div class="cats">Your favorites, pinned brands, notes and prices are saved on this phone only. Copy the text to back them up, or paste a backup to restore it.</div><textarea id="bk" rows="4" aria-label="Backup text" style="width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea><div class="row2"><button id="exp">Create backup</button><button id="imp">Restore</button></div></div></div>';
+  h+='<div class="note"><b>Real-deal check:</b> the app records each price every day. “Real deal” means the price is the lowest in recent weeks or just dropped. “Looks inflated” means the item never actually sold near its crossed-out price. It needs about 2 weeks of history before it can judge.</div>';
+  h+='<div class="note">Tip: the ◐ button at the top switches between automatic, light and dark theme.</div>';
+  return h}
+var OCC=[['Eid','🌙',['White kurta','Kurta','Shalwar kameez (stitched)','Waistcoat','Formal shoes']],['Shaadi','💍',['Sherwani','Waistcoat','Kurta','Shalwar kameez (stitched)','Formal shoes']],['Office','💼',['Formal dress shirt','Casual shirt','Formal shoes']],['Casual','👕',['Polo shirt','Plain T-shirt','Denim jeans','Casual shirt','Sneakers']],['Winter','🧥',['Hoodie','Winter jacket']]];
+var SZ=['S','M','L','XL','XXL'],SH=['39','40','41','42','43','44','45'];
+function isShoe(p){return p[2]==='Sneakers'||p[2]==='Formal shoes'}
+function sizeOk(p){var sz=p[12]||[];if(!sz.length)return 0;var mine=isShoe(p)?(CUR?CUR.shoe:S.shoe):(CUR?CUR.size:S.size);if(!mine)return 0;return sz.indexOf(mine)>-1?1:-1}
+function score(p){var s=S.b[p[0]];return (p[13]==='f'?0:pct(p)*100)+(p[13]==='r'?12:0)+(s.fd==='yes'?8:s.fd==='cond'?4:0)+(s.cod==='yes'?5:s.cod==='usual'?3:0)+(sizeOk(p)===1?10:0)+(isNew(p)?2:0)}
+function hcard(p){var b=find(p[0]),s=S.b[p[0]],sz=sizeOk(p),pc=Math.round(pct(p)*100),k=pkey(p);
+  var t=vtag(p)+(pc?'<span class="t s">'+(p[13]==='f'?'Claimed ':'')+pc+'% off</span>':'')+(s.fd==='yes'?'<span class="t y">Free delivery</span>':s.fd==='cond'?'<span class="t y">Free delivery '+esc(s.fdText)+'</span>':'')+(s.cod==='yes'?'<span class="t y">COD</span>':s.cod==='usual'?'<span class="t">COD usually offered</span>':'')+(sz===1?'<span class="t y">'+(CUR?'In their size':'In your size')+'</span>':'<span class="t">'+(CUR&&!CUR.size&&!CUR.shoe?'Check their size':'Size not checked')+'</span>')+(isNew(p)?'<span class="t y">New in</span>':'');
+  return '<div class="card"><div class="top">'+(p[10]&&/^https?:\/\//i.test(p[10])?'<img class="ph" loading="lazy" referrerpolicy="no-referrer" alt="" src="'+esc(p[10])+'">':'')+'<div style="flex:1;min-width:0"><div class="nm hd">'+esc(p[1])+'</div><div class="cats">'+esc(b[1])+' · '+esc(p[2])+'</div></div><div><div class="big">'+rs(p[3])+'</div>'+(p[4]>p[3]?'<div class="cats" style="text-align:right;text-decoration:line-through">'+rs(p[4])+'</div>':'')+'<button class="fv" data-k="'+esc(k)+'" aria-label="Favorite">'+(S.fav[k]?'♥':'♡')+'</button></div></div><div class="tags">'+t+'</div>'+adv(p)+'<div class="acts">'+(p[6]?'<a class="opn" data-k="'+esc(k)+'" href="'+esc(p[6])+'" target="_blank" rel="noopener noreferrer">Open page</a>':'')+'<a href="https://wa.me/?text='+encodeURIComponent(b[1]+' - '+p[1]+': '+rs(p[3])+(p[6]?' '+p[6]:''))+'" target="_blank" rel="noopener noreferrer">Share</a><button class="sc" data-k="'+esc(k)+'">Card</button></div></div>'}
+function home(){
+  var Q=hm.q?parseQ(hm.q):null,oc=OCC.filter(function(o){return o[0]===hm.occ})[0],arts2=oc?(hm.art?[hm.art]:oc[2]):null;
+  var h=homeTop()+'<div class="card"><div class="nm hd" style="font-size:1.3rem">What do you need?</div><div class="occ">'+OCC.map(function(o){return '<button data-oc="'+o[0]+'" class="'+(hm.occ===o[0]?'on':'')+'">'+o[1]+' '+o[0]+'</button>'}).join('')+'</div>';
+  if(oc)h+='<div class="chips wrapc" style="margin-top:8px"><button data-ha="" class="'+(hm.art?'':'on')+'">Anything here</button>'+oc[2].map(function(a){return '<button data-ha="'+esc(a)+'" class="'+(hm.art===a?'on':'')+'">'+esc(a)+'</button>'}).join('')+'</div>';
+  h+='<label style="margin-top:12px">My budget</label><div class="chips wrapc">'+[[2000,'Under 2,000'],[3000,'Under 3,000'],[5000,'Under 5,000'],[8000,'Under 8,000'],[12000,'Under 12,000'],[0,'Any']].map(function(b){return '<button data-hb="'+b[0]+'" class="'+(S.hb===b[0]?'on':'')+'">'+(b[0]===0?'Any budget':'Rs '+b[1].replace('Under ','under '))+'</button>'}).join('')+'</div>'+
+   '<div class="row2" style="margin-top:12px"><div><label for="hsz">My clothing size</label><select id="hsz"><option value="">Not set</option>'+SZ.map(function(z){return '<option'+(S.size===z?' selected':'')+'>'+z+'</option>'}).join('')+'</select></div><div><label for="hsh">My shoe size (EU)</label><select id="hsh"><option value="">Not set</option>'+SH.map(function(z){return '<option'+(S.shoe===z?' selected':'')+'>'+z+'</option>'}).join('')+'</select></div></div></div>';
+  h+=(oc&&!Q?bundleCard(oc[0]):'');
+  var R=allP().filter(function(p){return sizeOk(p)!==-1&&(Q?qmatch(p,Q):((!arts2||arts2.indexOf(p[2])>-1)&&(!S.hb||p[3]<=S.hb)))});
+  R.sort(function(a,b){return hm.mode==='cheap'?a[3]-b[3]:(score(b)-score(a))||a[3]-b[3]});
+  h+='<div class="top" style="align-items:center;margin:14px 2px 0"><div class="nm hd">'+(Q?'Results for your search':oc?'Top picks for '+oc[0]:'Best deals right now')+'</div><div class="chips" style="padding:0"><button data-hm="best" class="'+(hm.mode==='best'?'on':'')+'">Best value</button><button data-hm="cheap" class="'+(hm.mode==='cheap'?'on':'')+'">Cheapest</button></div></div>';
+  if(!LDATE)h+='<div class="note">Showing a small sample. Run the scraper to see every brand.</div>';
+  else if(!allP().some(function(p){return p[13]&&p[13]!=='t'}))h+='<div class="note">Real-deal check is tracking prices. Verdicts appear after about 2 weeks of daily updates.</div>';
+  if(!R.length)h+='<div class="empty">Nothing found in this budget and size. Try a higher budget or another item.</div>';
+  else h+=R.slice(0,hm.n).map(hcard).join('')+(R.length>hm.n?'<button class="pri" id="hmore" style="width:100%;margin-top:6px">Show 5 more ('+(R.length-hm.n)+' left)</button>':'');
+  return h}
+var EV=[['Winter sale season winds down (usually)','2027-01-31','sale','Winter stock is usually cleared by now. Buy winter items before this.'],
+['Eid ul Fitr (expected, may move a day)','2027-03-10','eid','New Eid collections arrive at full price. Order early, delivery gets slow near Eid.'],
+['Eid ul Adha (expected, may move a day)','2027-05-17','eid','Order a week or two before. Delivery slows down.'],
+['Azadi sale season','2027-08-14','sale','Many brands run 14 August sales.'],
+['11.11 sale','2027-11-11','sale','Big online sale day.'],
+['12.12 sale','2027-12-12','sale','Another online sale day.']];
+function nextEv(n){var t=new Date();t=new Date(t.getFullYear(),t.getMonth(),t.getDate());return EV.map(function(e){return {n:e[0],note:e[3],kind:e[2],d:Math.ceil((new Date(e[1]+'T00:00:00')-t)/864e5)}}).filter(function(e){return e.d>=0}).sort(function(a,b){return a.d-b.d}).slice(0,n)}
+function adv(p){var e=nextEv(5),x='';
+  if(p[13]==='r')x='Buy now: this price is lower than recent weeks.';
+  else if(p[13]==='f')x='Think twice: the discount looks inflated.';
+  else{var eid=e.filter(function(v){return v.kind==='eid'&&v.d<=21})[0],sl=e.filter(function(v){return v.kind==='sale'&&v.d<=25})[0];
+    if(eid)x='Eid is in '+eid.d+' days. Order soon, delivery gets slow.';
+    else if(sl)x=sl.n+' is in '+sl.d+' days. If you can wait, prices may drop.'}
+  return x?'<div class="cats" style="margin-top:6px">'+esc(x)+'</div>':''}
+var SLOTS={Eid:[['Kurta or shalwar kameez',['White kurta','Kurta','Shalwar kameez (stitched)'],.45],['Waistcoat',['Waistcoat'],.25],['Shoes',['Formal shoes'],.30]],
+Shaadi:[['Sherwani or kurta',['Sherwani','Kurta','Shalwar kameez (stitched)'],.5],['Waistcoat',['Waistcoat'],.2],['Shoes',['Formal shoes'],.3]],
+Office:[['Shirt',['Formal dress shirt','Casual shirt'],.5],['Shoes',['Formal shoes'],.5]],
+Casual:[['Top',['Polo shirt','Plain T-shirt','Casual shirt'],.35],['Jeans',['Denim jeans'],.4],['Sneakers',['Sneakers'],.25]],
+Winter:[['Jacket',['Winter jacket'],.6],['Hoodie',['Hoodie'],.4]]};
+function bundleCard(occ){var sl=SLOTS[occ];if(!sl)return '';
+  if(!S.hb)return '<div class="note">Pick a budget above and I will put together a full '+esc(occ)+' outfit.</div>';
+  var all=allP(),tot=0,rows='',txt=occ+' outfit under '+rs(S.hb)+':\n';
+  sl.forEach(function(s){var cap=S.hb*s[2];
+    var c=all.filter(function(p){return s[1].indexOf(p[2])>-1&&p[3]<=cap&&sizeOk(p)!==-1}).sort(function(a,b){return (score(b)-score(a))||a[3]-b[3]})[0];
+    if(!c){rows+='<div class="cmpr" style="grid-template-columns:1fr"><div><div class="nm">'+esc(s[0])+'</div><div class="cats">Nothing found under '+rs(cap)+'</div></div></div>';return}
+    tot+=c[3];txt+='- '+find(c[0])[1]+' '+c[1]+': '+rs(c[3])+(c[6]?' '+c[6]:'')+'\n';
+    rows+='<div class="cmpr"><div><div class="cats">'+esc(s[0])+'</div><div class="nm">'+esc(c[1])+'</div><div class="cats">'+esc(find(c[0])[1])+'</div></div><div class="big">'+rs(c[3])+'</div>'+(c[6]?'<a class="opn" data-k="'+esc(pkey(c))+'" href="'+esc(c[6])+'" target="_blank" rel="noopener noreferrer">Open</a>':'<span></span>')+'</div>'});
+  txt+='Total: '+rs(tot);
+  return '<div class="card"><div class="nm hd">Your '+esc(occ)+' outfit</div>'+rows+'<div class="cmpr" style="grid-template-columns:1fr auto"><div class="nm">Total</div><div class="big">'+rs(tot)+'</div></div><div class="cats">Budget '+rs(S.hb)+(tot&&tot<S.hb?', '+rs(S.hb-tot)+' left':'')+'</div><div class="acts"><a href="https://wa.me/?text='+encodeURIComponent(txt)+'" target="_blank" rel="noopener noreferrer">Share outfit</a></div></div>'}
+function favPrice(k){var p=allP().filter(function(x){return pkey(x)===k})[0];return p?p[3]:1}
+function favDrops(){var all=allP(),o=[],ch=0;Object.keys(S.fav).forEach(function(k){var p=all.filter(function(x){return pkey(x)===k})[0];if(!p)return;var was=S.fav[k];if(was===1){S.fav[k]=p[3];ch=1;return}if(p[3]<was)o.push({p:p,was:was})});if(ch)save();return o}
+var AKW=[[/kurta|kurte|کرتا/,['White kurta','Kurta']],[/shalwar|kameez|qameez|شلوار|قمیض/,['Shalwar kameez (stitched)','Unstitched suit']],[/polo/,['Polo shirt']],[/t-?shirt|tshirt|\btee\b/,['Plain T-shirt']],[/\bshirt/,['Formal dress shirt','Casual shirt']],[/jeans|denim|\bjean\b|جینز/,['Denim jeans']],[/hoodie|sweatshirt/,['Hoodie']],[/jacket|jaket|\bcoat\b|puffer/,['Winter jacket']],[/waistcoat|waskat|waist coat|\bvest\b/,['Waistcoat']],[/sherwani|شیروانی/,['Sherwani']],[/sneaker|keds|trainer/,['Sneakers']],[/\bshoes?\b|joota|jootay|jute|loafer|chappal|جوتا|جوتے/,['Formal shoes','Sneakers']]];
+var CKW=[[/kala|kaala|black|کالا|کالے/,'black'],[/safed|white|سفید/,'white'],[/neela|nila|blue|navy|نیلا/,'blue'],[/grey|gray|sleti|سلیٹی/,'grey'],[/\bhara\b|green|سبز/,'green'],[/bhoora|brown/,'brown'],[/maroon|\blal\b|\bred\b|لال|سرخ/,'red'],[/cream|beige|khaki/,'cream'],[/peela|yellow|پیلا/,'yellow']];
+var COLW={white:/white|ivory|off.?white/,black:/black/,blue:/blue|navy/,grey:/grey|gray|charcoal/,green:/green|olive/,brown:/brown|tan|camel/,red:/red|maroon|burgundy/,cream:/cream|beige|khaki|sand/,yellow:/yellow|mustard/};
+function parseQ(q){q=q.toLowerCase();var o={arts:null,col:'',max:0,min:0,sale:/\bsale\b|discount|رعایت/.test(q),cod:/\bcod\b|cash on|کیش/.test(q),fd:/free delivery|free shipping/.test(q),words:[]};
+  AKW.forEach(function(a){if(!o.arts&&a[0].test(q))o.arts=a[1]});
+  CKW.forEach(function(c){if(!o.col&&c[0].test(q))o.col=c[1]});
+  var m=q.match(/(\d[\d,]*)\s*(hazar|hazaar|thousand|ہزار|k\b)?/);
+  if(m){var n=parseInt(m[1].replace(/,/g,''),10);if(m[2])n*=1000;if(n>=300){if(/zyada|zyaada|above|over|upar|more than|زیادہ/.test(q))o.min=n;else o.max=n}}
+  if(!o.arts&&!o.col&&!o.max&&!o.min&&!o.sale&&!o.cod&&!o.fd)o.words=q.split(/[^a-z0-9]+/).filter(function(w){return w.length>2});
+  return o}
+function qmatch(p,Q){var s=S.b[p[0]],t=(p[1]+' '+find(p[0])[1]).toLowerCase();
+  if(Q.arts&&Q.arts.indexOf(p[2])<0)return false;
+  if(Q.col&&!COLW[Q.col].test(t))return false;
+  if(Q.max&&p[3]>Q.max)return false;if(Q.min&&p[3]<Q.min)return false;
+  if(Q.sale&&!(p[4]>p[3]))return false;
+  if(Q.cod&&!(s.cod==='yes'||s.cod==='usual'))return false;
+  if(Q.fd&&!(s.fd==='yes'||s.fd==='cond'))return false;
+  if(Q.words.length&&!Q.words.some(function(w){return t.indexOf(w)>-1}))return false;return true}
+function qdesc(Q){var a=[];if(Q.arts)a.push(Q.arts[0]);if(Q.col)a.push(Q.col);if(Q.max)a.push('under '+rs(Q.max));if(Q.min)a.push('over '+rs(Q.min));if(Q.sale)a.push('on sale');if(Q.cod)a.push('COD');if(Q.fd)a.push('free delivery');if(Q.words.length)a.push(Q.words.join(' '));return a.join(' · ')||'everything'}
+function listen(){var r=new SR();r.lang='ur-PK';r.interimResults=false;r.onresult=function(e){var t=e.results[0][0].transcript;hm.q=t;hm.n=5;render();toast('Heard: '+t)};r.onerror=function(){toast('Could not hear that. Try again.')};try{r.start();toast('Listening…')}catch(x){}}
+function digest(){var all=allP().slice().sort(function(a,b){return score(b)-score(a)||a[3]-b[3]}).slice(0,5);
+  return '*Gents Deals PK, '+(LDATE||'today')+'*\nTop deals:\n'+all.map(function(p,i){var pc=Math.round(vpct(p)*100);return (i+1)+'. '+find(p[0])[1]+' - '+p[1]+': '+rs(p[3])+(pc?' ('+pc+'% off)':'')+(p[13]==='r'?' [real deal]':'')+(p[6]?'\n'+p[6]:'')}).join('\n')+'\n_Prices change. Confirm on the brand site before buying._'}
+function rr(x,a,b,w,h2,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h2,r);x.arcTo(a+w,b+h2,a,b+h2,r);x.arcTo(a,b+h2,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();x.fill()}
+function wrap(x,t,a,b,mw,lh,ml){var ws=t.split(' '),l='',n=0;for(var i=0;i<ws.length;i++){var tt=l?l+' '+ws[i]:ws[i];if(x.measureText(tt).width>mw&&l){x.fillText(l,a,b+n*lh);n++;l=ws[i];if(n>=ml-1){l=ws.slice(i).join(' ');break}}else l=tt}x.fillText(l.length>38&&n>=ml-1?l.slice(0,36)+'…':l,a,b+n*lh);return n+1}
+function makeCard(p){var b=find(p[0]),c=document.createElement('canvas');c.width=1080;c.height=1350;var x=c.getContext('2d'),pc=Math.round(pct(p)*100);
+  x.fillStyle='#0f766e';x.fillRect(0,0,1080,1350);x.fillStyle='#fff';rr(x,60,150,960,1050,36);
+  x.fillStyle='#ffffff';x.font='bold 46px sans-serif';x.fillText('Gents Deals PK',60,100);
+  x.fillStyle='#5b6b82';x.font='42px sans-serif';x.fillText(b[1].toUpperCase(),110,260);
+  x.fillStyle='#1b2a41';x.font='bold 62px sans-serif';var n=wrap(x,p[1],110,350,860,76,3);
+  var y=350+n*76+60;x.font='bold 150px sans-serif';x.fillText(rs(p[3]),110,y+60);y+=130;
+  if(p[4]>p[3]){x.fillStyle='#5b6b82';x.font='48px sans-serif';var w=rs(p[4]);x.fillText(w,110,y);var mw=x.measureText(w).width;x.fillRect(110,y-16,mw,4);x.fillStyle='#b42318';x.font='bold 48px sans-serif';x.fillText((p[13]==='f'?'Claimed ':'')+pc+'% off',110+mw+30,y);y+=90}
+  if(p[13]==='r'){x.fillStyle='#0f7a45';x.font='bold 46px sans-serif';x.fillText('Real deal: '+(p[14]||''),110,y)}
+  x.fillStyle='#5b6b82';x.font='34px sans-serif';x.fillText('Price seen '+(p[5]||'')+'. Confirm before buying.',110,1150);
+  c.toBlob(function(bl){if(!bl){toast('Could not make the card');return}var f=null;try{f=new File([bl],'deal.png',{type:'image/png'})}catch(e){}
+    if(f&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:b[1]+' - '+p[1]+': '+rs(p[3])}).catch(function(){});
+    else{var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='deal.png';document.body.appendChild(a);a.click();document.body.removeChild(a);toast('Card saved')}})}
+function homeTop(){var h='';
+  if(LISO){var dd=Math.floor((new Date()-new Date(LISO+'T00:00:00'))/864e5);if(dd>2)h+='<div class="note">Prices were last updated '+dd+' days ago and may be out of date.</div>'}
+  h+='<div class="card"><label for="sq">Search in your own words</label><div style="display:grid;grid-template-columns:1fr auto'+(SR?' auto':'')+';gap:6px"><input id="sq" type="search" value="'+esc(hm.q)+'" placeholder="kala kurta 4000 se kam"><button id="sgo" class="pri">Go</button>'+(SR?'<button id="mic" aria-label="Speak">🎤</button>':'')+'</div>'+(hm.q?'<div class="cats" style="margin-top:6px">Looking for: '+esc(qdesc(parseQ(hm.q)))+' · <a href="#" id="sclr">Clear</a></div>':'')+'</div>';
+  var d=favDrops();
+  if(d.length)h+='<div class="card"><div class="nm hd">Price drops on your favorites</div>'+d.map(function(x){return '<div class="cmpr"><div><div class="nm">'+esc(x.p[1])+'</div><div class="cats">'+esc(find(x.p[0])[1])+' · saved at '+rs(x.was)+'</div></div><div class="big">'+rs(x.p[3])+'</div><span class="t y">-'+rs(x.was-x.p[3])+'</span></div>'}).join('')+'</div>';
+  var ev=nextEv(2);
+  if(ev.length)h+='<div class="card"><div class="nm hd">Coming up</div>'+ev.map(function(e){return '<div class="cmpr" style="grid-template-columns:1fr auto"><div><div class="nm">'+esc(e.n)+'</div><div class="cats">'+esc(e.note)+'</div></div><div class="big" style="font-size:1rem">'+(e.d===0?'Today':e.d+' days')+'</div></div>'}).join('')+'</div>';
+  return h+giftCard()}
+function healthCard(){var h='<div class="card"><div class="nm hd">Data health</div>';
+  if(!RPT)return h+'<div class="empty">No report yet. It appears after the scraper runs.</div></div>';
+  var ks=Object.keys(RPT.brands||{}),bad=ks.filter(function(k){return RPT.brands[k].status==='failed'});
+  h+='<div class="cats">Last run: '+esc(RPT.updated_iso||'')+'. '+(bad.length?bad.length+' of '+ks.length+' brands need attention.':'All active brands updated.')+'</div>';
+  ks.sort(function(a,b){return (RPT.brands[a].status==='failed'?0:1)-(RPT.brands[b].status==='failed'?0:1)});
+  return h+ks.map(function(k){var r=RPT.brands[k],b=find(k);return '<div class="cmpr" style="grid-template-columns:1fr auto"><div><div class="nm">'+(r.status==='ok'?'✓ ':r.status==='disabled'?'– ':'⚠ ')+esc(b?b[1]:k)+'</div><div class="cats">'+esc(r.msg||'')+(r.status==='failed'&&r.last_ok?' Last good: '+esc(r.last_ok):'')+'</div></div><div class="big" style="font-size:1rem">'+(r.count||0)+'</div></div>'}).join('')+'</div>'}
+function calCard(){return '<div class="card"><div class="nm hd">Sale calendar</div>'+nextEv(6).map(function(e){return '<div class="cmpr" style="grid-template-columns:1fr auto"><div><div class="nm">'+esc(e.n)+'</div><div class="cats">'+esc(e.note)+'</div></div><div class="big" style="font-size:1rem">'+(e.d===0?'Today':e.d+' days')+'</div></div>'}).join('')+'<div class="cats" style="margin-top:8px">These are usual patterns, not promises. Eid dates are expected dates and can move by a day.</div></div>'}
+function digCard(){return '<div class="card"><div class="nm hd">Daily deals for WhatsApp</div><div class="cats">Copies today’s top 5 deals as a message you can paste into a group.</div><div class="acts"><button id="dig">Copy message</button><a href="https://wa.me/?text='+encodeURIComponent(digest())+'" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a></div></div>'}
+var GWHO=[['Father','👨',['Kurta','White kurta','Shalwar kameez (stitched)','Waistcoat','Formal shoes']],['Brother','🧑',['Polo shirt','Denim jeans','Hoodie','Sneakers','Casual shirt']],['Younger brother or son','👦',['Hoodie','Sneakers','Plain T-shirt','Polo shirt']],['Friend','🤝',['Hoodie','Polo shirt','Sneakers','Winter jacket','Plain T-shirt']],['Groom or husband','🤵',['Sherwani','Waistcoat','Formal shoes','Kurta','Shalwar kameez (stitched)']],['Boss or colleague','💼',['Formal dress shirt','Formal shoes','Waistcoat']]];
+var GOCC=[['Birthday',[]],['Eid',['White kurta','Kurta','Shalwar kameez (stitched)']],['Shaadi',['Sherwani','Waistcoat','Formal shoes']],['Winter',['Winter jacket','Hoodie']]];
+function giftIdeas(){var w=GWHO.filter(function(x){return x[0]===gf.who})[0];if(!w)return '';
+  var oc=GOCC.filter(function(x){return x[0]===gf.occ})[0],ol=oc?oc[1]:[],ar=w[2];
+  if(ol.length){var ix=ar.filter(function(a){return ol.indexOf(a)>-1});ar=ix.length?ix:ol}
+  CUR={size:gf.size,shoe:gf.shoe};
+  var all=allP(),picks=[];
+  ar.forEach(function(a){var c=all.filter(function(p){return p[2]===a&&(!gf.b||p[3]<=gf.b)&&sizeOk(p)!==-1}).sort(function(x,y){return (score(y)-score(x))||x[3]-y[3]})[0];if(c)picks.push(c)});
+  picks.sort(function(x,y){return (score(y)-score(x))||x[3]-y[3]});
+  var h='<div class="top" style="align-items:center;margin:14px 2px 0"><div class="nm hd">Gift ideas for '+esc(w[0])+(oc?' ('+esc(oc[0])+')':'')+'</div></div>';
+  if(!gf.size&&!gf.shoe)h+='<div class="note">Size not known. Ask them, or check the size chart on the brand page before buying.</div>';
+  h+=picks.length?picks.slice(0,5).map(hcard).join(''):'<div class="empty">Nothing found in this budget. Try a higher budget.</div>';
+  CUR=null;return h}
+function giftCard(){var h='<div class="card"><div class="top" style="align-items:center"><div class="nm hd">🎁 Gift finder</div><button id="gopen">'+(gf.open?'Close':'Open')+'</button></div>';
+  if(!gf.open)return h+'<div class="cats">Not sure what to buy for someone? Tap Open and I will suggest.</div></div>';
+  h+='<label style="margin-top:10px">Who is it for?</label><div class="chips wrapc">'+GWHO.map(function(w){return '<button data-gw="'+esc(w[0])+'" class="'+(gf.who===w[0]?'on':'')+'">'+w[1]+' '+w[0]+'</button>'}).join('')+'</div>';
+  h+='<label style="margin-top:10px">Occasion</label><div class="chips wrapc">'+GOCC.map(function(o){return '<button data-go="'+o[0]+'" class="'+(gf.occ===o[0]?'on':'')+'">'+o[0]+'</button>'}).join('')+'</div>';
+  h+='<label style="margin-top:10px">Budget</label><div class="chips wrapc">'+[[2000,'Under 2,000'],[3000,'Under 3,000'],[5000,'Under 5,000'],[8000,'Under 8,000'],[0,'Any']].map(function(b){return '<button data-gb="'+b[0]+'" class="'+(gf.b===b[0]?'on':'')+'">'+(b[0]===0?'Any budget':'Rs '+b[1].replace('Under ','under '))+'</button>'}).join('')+'</div>';
+  h+='<div class="row2" style="margin-top:10px"><div><label for="gsz">Their clothing size</label><select id="gsz"><option value="">Don’t know</option>'+SZ.map(function(z){return '<option value="'+z+'"'+(gf.size===z?' selected':'')+'>'+z+'</option>'}).join('')+'</select></div><div><label for="gsh">Their shoe size (EU)</label><select id="gsh"><option value="">Don’t know</option>'+SH.map(function(z){return '<option value="'+z+'"'+(gf.shoe===z?' selected':'')+'>'+z+'</option>'}).join('')+'</select></div></div></div>';
+  return h+giftIdeas()}
+var UR={"More": "Mazeed", "All": "Sab", "Go": "Dhoondein", "Edit": "Tabdeel", "Close": "Band karein", "Open": "Kholein", "Clear": "Saaf karein", "Got it": "Samajh gaya", "Saved": "Mehfooz", "Restore": "Bahal karein", "Create backup": "Backup banayein", "Copy as text": "Text copy karein", "Copy message": "Message copy karein", "Send on WhatsApp": "WhatsApp par bhejein", "Share": "Share karein", "Picked": "Chuna gaya", "Open page": "Page kholein", "Today": "Aaj", "Not affiliated with any brand. Brand names belong to their owners.": "Kisi brand se koi talluq nahi. Brand ke naam un ke maalikon ke hain.", "What do you need?": "Aap ko kya chahiye?", "Search in your own words": "Apne alfaaz mein dhoondein", "Anything here": "Koi bhi", "My budget": "Mera budget", "Any budget": "Koi bhi budget", "My clothing size": "Mere kapron ka size", "My shoe size (EU)": "Mere joote ka size (EU)", "Not set": "Set nahi", "Best value": "Behtareen value", "Cheapest": "Sab se sasta", "Best deals right now": "Is waqt ki behtareen deals", "Results for your search": "Aap ki talash ke nateeje", "Showing a small sample. Run the scraper to see every brand.": "Sirf chhota sa namoona dikhaya ja raha hai. Tamam brands dekhne ke liye scraper chalayein.", "Nothing found in this budget and size. Try a higher budget or another item.": "Is budget aur size mein kuch nahi mila. Zyada budget ya doosri cheez try karein.", "🧥 Winter": "🧥 Sardi", "Winter": "Sardi", "Occasion": "Mauqa", "Coming up": "Aane wala", "Budget": "Budget", "Winter sale season winds down (usually)": "Sardi ki sale ka season khatam hota hai (aam tor par)", "Winter stock is usually cleared by now. Buy winter items before this.": "Is waqt tak sardi ka stock aam tor par khatam ho jata hai. Sardi ki cheezein is se pehle khareed lein.", "Eid ul Fitr (expected, may move a day)": "Eid ul Fitr (mutawaqqa, aik din aage peeche ho sakti hai)", "New Eid collections arrive at full price. Order early, delivery gets slow near Eid.": "Naye Eid collections poori qeemat par aate hain. Jaldi order karein, Eid ke qareeb delivery sust ho jati hai.", "Eid ul Adha (expected, may move a day)": "Eid ul Adha (mutawaqqa, aik din aage peeche ho sakti hai)", "Order a week or two before. Delivery slows down.": "Aik do hafte pehle order karein. Delivery sust ho jati hai.", "Azadi sale season": "Azadi sale ka season", "Many brands run 14 August sales.": "Kai brands 14 August par sale lagate hain.", "Big online sale day.": "Online sale ka bara din.", "Another online sale day.": "Online sale ka aik aur din.", "Price drops on your favorites": "Pasandeeda cheezon ki qeemat mein kami", "Buy now: this price is lower than recent weeks.": "Abhi khareeden: yeh qeemat pichle hafton se kam hai.", "Think twice: the discount looks inflated.": "Soch kar khareedein: discount badha charha lagta hai.", "🎁 Gift finder": "🎁 Tohfa dhoondein", "Not sure what to buy for someone? Tap Open and I will suggest.": "Kisi ke liye kya lena hai, samajh nahi aa raha? Open dabayein, main batata hun.", "Who is it for?": "Yeh kis ke liye hai?", "👨 Father": "👨 Abbu", "🧑 Brother": "🧑 Bhai", "👦 Younger brother or son": "👦 Chhota bhai ya beta", "🤝 Friend": "🤝 Dost", "🤵 Groom or husband": "🤵 Dulha ya shauhar", "💼 Boss or colleague": "💼 Boss ya colleague", "Father": "Abbu", "Brother": "Bhai", "Younger brother or son": "Chhota bhai ya beta", "Friend": "Dost", "Groom or husband": "Dulha ya shauhar", "Boss or colleague": "Boss ya colleague", "Their clothing size": "Un ke kapron ka size", "Their shoe size (EU)": "Un ke joote ka size (EU)", "Don’t know": "Maloom nahi", "Size not known. Ask them, or check the size chart on the brand page before buying.": "Size maloom nahi. Un se poochh lein, ya khareedne se pehle brand ke page par size chart dekh lein.", "Nothing found in this budget. Try a higher budget.": "Is budget mein kuch nahi mila. Zyada budget try karein.", "Check their size": "Un ka size check karein", "In their size": "Un ke size mein", "No favorites yet. Tap the heart on a product to save it.": "Abhi koi pasandeeda nahi. Save karne ke liye dil par tap karein.", "Kurta or shalwar kameez": "Kurta ya shalwar kameez", "Sherwani or kurta": "Sherwani ya kurta", "Shoes": "Joote", "Total": "Kul", "Share outfit": "Outfit share karein", "Free delivery (on prepaid orders)": "Free delivery (prepaid orders par)", "Free delivery on prepaid orders": "Prepaid orders par free delivery", "Free on prepaid orders": "Prepaid orders par free", "Always free": "Hamesha free", "Free over a limit": "Had se zyada par free", "Free delivery limit": "Free delivery ki had", "Sale ends (optional)": "Sale kab khatam (optional)", "Sale details": "Sale ki tafseel", "No sale": "Sale nahi", "On sale": "Sale par", "Not sure": "Pata nahi", "Usually offered": "Aam tor par milta hai", "Confirmed": "Confirm", "Not offered": "Nahi milta", "Usually": "Aam tor par", "Check current offers online": "Maujooda offers online dekhein", "Delivery fee unconfirmed": "Delivery fee confirm nahi", "COD confirmed": "COD confirm", "COD usually offered": "COD aam tor par milta hai", "COD unknown": "COD maloom nahi", "No COD": "COD nahi", "COD only": "Sirf COD", "Real deals": "Asli deals", "♥ Favorites": "♥ Pasandeeda", "Size not checked": "Size check nahi hua", "In your size": "Aap ke size mein", "New in": "Naya", "Ends today": "Aaj khatam", "Sale ended": "Sale khatam", "Check site": "Site dekhein", "No COD info": "COD ki maloomat nahi", "date not shown": "tareekh nahi di", "Sales, delivery and COD change often. Tags marked “usually” or “unsure” are not confirmed. Tap Edit on a brand to correct them.": "Sale, delivery aur COD aksar badalte rehte hain. “Aam tor par” ya “pata nahi” wale tags confirm nahi hain. Durust karne ke liye brand par Edit dabayein.", "Delivery check: my order total (Rs)": "Delivery check: mera order total (Rs)", "Tips": "Mashwarey", "Tap ☆ to pin a brand to the top. Tap Edit to mark its sale and free delivery. In Products, tap ♡ to save an item and Compare to line two up. Pull down to refresh.": "Brand ko upar rakhne ke liye ☆ dabayein. Uski sale aur free delivery likhne ke liye Edit dabayein. Products mein ♡ se cheez save karein aur Compare se do cheezein saath rakhein. Refresh ke liye neeche kheenchein.", "Prices were copied from brand pages and price listings on the dates shown. They change often, so open the page to confirm before you buy.": "Qeematein brand pages aur price listings se dikhayi gayi tareekhon par li gayi hain. Yeh aksar badalti hain, is liye khareedne se pehle page khol kar confirm karein.", "Article": "Cheez", "All articles": "Tamam cheezein", "All brands": "Tamam brands", "Sort by": "Tarteeb", "Lowest price": "Sab se kam qeemat", "Highest price": "Sab se zyada qeemat", "Best deals (biggest % off)": "Behtareen deals (sab se zyada % off)", "Min price (Rs)": "Kam az kam qeemat (Rs)", "Max price (Rs)": "Zyada se zyada qeemat (Rs)", "Add a product": "Product shamil karein", "Product name": "Product ka naam", "Old price (optional)": "Purani qeemat (optional)", "Product link (optional)": "Product ka link (optional)", "Save product": "Product mehfooz karein", "Price (Rs)": "Qeemat (Rs)", "Add a price": "Qeemat shamil karein", "Save price": "Qeemat mehfooz karein", "Add article": "Cheez shamil karein", "Totals include delivery, so the cheapest result is what you actually pay. Saving a price for a brand again replaces the old one.": "Total mein delivery shamil hai, is liye sab se sasta nateeja wohi hai jo aap asal mein dete hain. Kisi brand ki qeemat dobara save karne se purani badal jati hai.", "Side by side": "Aamne saamne", "Price": "Qeemat", "Seen": "Dekha gaya", "Delivery": "Delivery", "Recently viewed": "Haal hi mein dekhe", "Products you open will show up here.": "Jo products aap kholein ge woh yahan nazar aayenge.", "These are usual patterns, not promises. Eid dates are expected dates and can move by a day.": "Yeh aam tor par dekhe gaye andaaz hain, wada nahi. Eid ki tareekhein mutawaqqa hain aur aik din aage peeche ho sakti hain.", "Daily deals for WhatsApp": "WhatsApp ke liye rozana deals", "Copies today’s top 5 deals as a message you can paste into a group.": "Aaj ki top 5 deals ka message copy karta hai jo aap kisi group mein paste kar sakein.", "Data health": "Data ki sehat", "No report yet. It appears after the scraper runs.": "Abhi report nahi. Scraper chalne ke baad nazar aayegi.", "Backup and restore": "Backup aur bahali", "Your favorites, pinned brands, notes and prices are saved on this phone only. Copy the text to back them up, or paste a backup to restore it.": "Aap ke pasandeeda, pin kiye brands, notes aur qeematein sirf is phone par mehfooz hain. Backup ke liye text copy karein, ya bahal karne ke liye backup paste karein.", "Tip: the ◐ button at the top switches between automatic, light and dark theme.": "Mashwara: upar ◐ button automatic, light aur dark theme badalta hai.", "Real-deal check:": "Asli deal check:", "the app records each price every day. “Real deal” means the price is the lowest in recent weeks or just dropped. “Looks inflated” means the item never actually sold near its crossed-out price. It needs about 2 weeks of history before it can judge.": "app har qeemat roz record karta hai. “Asli deal” ka matlab hai qeemat haal ke hafton mein sab se kam hai ya abhi giri hai. “Badha charha” ka matlab hai cheez kabhi apni kati hui qeemat ke qareeb nahi bikki. Faisla karne ke liye isay takreeban 2 hafton ki history chahiye.", "Kurta & shalwar kameez": "Kurta aur shalwar kameez", "Unstitched": "Bina silai", "Casual & tees": "Casual aur tees", "Winter wear": "Sardi ke kapray", "Wedding & sherwani": "Shaadi aur sherwani", "Footwear": "Joote", "White kurta": "Safed kurta", "Shalwar kameez (stitched)": "Shalwar kameez (silai shuda)", "Unstitched suit": "Bina silai suit", "Formal dress shirt": "Formal shirt", "Denim jeans": "Jeans", "Winter jacket": "Sardi ki jacket", "Formal shoes": "Formal joote", "Other": "Dusra", "black": "kala", "white": "safed", "blue": "neela", "grey": "sleti", "green": "hara", "brown": "bhoora", "red": "lal", "yellow": "peela", "on sale": "sale par", "free delivery": "free delivery", "Winter sale up to 50% off (reported 7 Dec 2026).": "Sardi ki sale, 50% tak off (7 Dec 2026 ko report hui).", "Winter sale with deep discounts (reported this season; check the current percentage).": "Sardi ki sale, bhari discounts ke saath (is season report hui; maujooda percentage check karein).", "11.11 sale: men’s items 20–45% off, started 6 Nov 2026. May have ended; check the site.": "11.11 sale: mardana cheezein 20–45% off, 6 Nov 2026 se shuru. Khatam ho chuki ho sakti hai; site check karein.", "@Search": "@Dhoondein", "@Change theme": "@Theme badlein", "@Favorite": "@Pasandeeda", "@Pin brand": "@Brand pin karein", "@Remove price": "@Qeemat hatayein", "@Speak": "@Boliye", "@0 if free": "@0 agar free ho", "@Add another article": "@Aur cheez shamil karein", "@New article name": "@Nayi cheez ka naam", "@Backup text": "@Backup ka text", "@e.g. 4000": "@maslan 4000", "@e.g. Flat 30% off, ends 31 Dec": "@maslan Flat 30% off, 31 Dec ko khatam", "@e.g. over Rs 3,000": "@maslan Rs 3,000 se zyada", "Product saved": "Product mehfooz ho gaya", "Price saved": "Qeemat mehfooz ho gayi", "Price updated": "Qeemat update ho gayi", "Copied": "Copy ho gaya", "Could not copy": "Copy nahi ho saka", "Listings refreshed": "Listings refresh ho gayin", "Backup text ready to copy": "Backup ka text copy ke liye tayyar hai", "That text is not a valid backup": "Yeh text durust backup nahi hai", "Enter a name and price": "Naam aur qeemat likhein", "Enter a price first": "Pehle qeemat likhein", "Article added": "Cheez shamil ho gayi", "Refreshing…": "Refresh ho raha hai…", "Listening…": "Sun raha hun…", "Could not hear that. Try again.": "Sun nahi saka. Dobara koshish karein.", "Card saved": "Card mehfooz ho gaya", "Could not make the card": "Card nahi ban saka", "No listings found": "Koi listing nahi mili", "Could not refresh": "Refresh nahi ho saka"};
+var THM={Auto:'Khud kaar',Light:'Roshan',Dark:'Andhera'};
+var URX=[
+[/^(\d+) days?$/,function(m){return m[1]+' din'}],
+[/^Show 5 more \((\d+) left\)$/,function(m){return 'Aur 5 dikhayein ('+m[1]+' baqi)'}],
+[/^Rs under ([\d,]+)$/,function(m){return 'Rs '+m[1]+' se kam'}],
+[/^under (Rs [\d,]+)$/,function(m){return m[1]+' se kam'}],
+[/^over (Rs [\d,]+)$/,function(m){return m[1]+' se zyada'}],
+[/^Looking for: ([\s\S]*)$/,function(m){return 'Aap dhoond rahe hain: '+trs(m[1])}],
+[/^Top picks for (.+)$/,function(m){return trs(m[1])+' ke liye behtareen intikhab'}],
+[/^Gift ideas for (.+?)(?: \((.+)\))?$/,function(m){return trs(m[1])+' ke liye tohfe'+(m[2]?' ('+trs(m[2])+')':'')}],
+[/^Your (.+) outfit$/,function(m){return trs(m[1])+' ka poora outfit'}],
+[/^Budget (Rs [\d,]+)(?:, (Rs [\d,]+) left)?$/,function(m){return 'Budget '+m[1]+(m[2]?', '+m[2]+' bach gaye':'')}],
+[/^Nothing found under (Rs [\d,]+)$/,function(m){return m[1]+' se kam mein kuch nahi mila'}],
+[/^Pick a budget above and I will put together a full (.+) outfit\.$/,function(m){return 'Upar budget chunein, main '+trs(m[1])+' ka poora outfit bana dun ga.'}],
+[/^saved at (Rs [\d,]+)$/,function(m){return m[1]+' par mehfooz ki thi'}],
+[/^Prices were last updated (\d+) days ago and may be out of date\.$/,function(m){return 'Qeematein '+m[1]+' din pehle update hui thin aur purani ho sakti hain.'}],
+[/^Free delivery on your (Rs [\d,]+) order$/,function(m){return 'Aap ke '+m[1]+' ke order par free delivery'}],
+[/^Add (Rs [\d,]+) more for free delivery$/,function(m){return 'Free delivery ke liye '+m[1]+' aur shamil karein'}],
+[/^Ends in (\d+) days?$/,function(m){return m[1]+' din mein khatam'}],
+[/^(\d+) products(.*)$/,function(m){return m[1]+' products'+m[2].replace(/, (\d+) on sale/,', $1 sale par').replace(/, updated (.*)$/,', $1 ko update').replace(/ \(small sample.*\)$/,' (chhota namoona, poori list ke liye scraper chalayein)')}],
+[/^Real deal(?:: (.*))?$/,function(m){return 'Asli deal'+(m[1]?': '+trs(m[1]):'')}],
+[/^Discount looks inflated(?:: (.*))?$/,function(m){return 'Discount badha charha lagta hai'+(m[1]?': '+trs(m[1]):'')}],
+[/^Lowest in (\d+) days$/,function(m){return m[1]+' din mein sab se kam'}],
+[/^Dropped from (Rs [\d,]+) recently$/,function(m){return 'Haal hi mein '+m[1]+' se kam hui'}],
+[/^Never sold near (Rs [\d,]+) in (\d+) days$/,function(m){return m[2]+' din mein kabhi '+m[1]+' ke qareeb nahi bika'}],
+[/^Same price for (\d+) days$/,function(m){return m[1]+' din se yahi qeemat'}],
+[/^Discount not verified yet(?: \((.*)\))?$/,function(m){return 'Discount ki tasdeeq abhi nahi hui'+(m[1]?' ('+trs(m[1])+')':'')}],
+[/^Tracking since (.*)$/,function(m){return 'Nigrani '+m[1]+' se'}],
+[/^(Claimed )?(\d+)% off(?:, was (.*))?$/,function(m){return (m[1]?'Dawa: ':'')+m[2]+'% off'+(m[3]?', pehle '+m[3]:'')}],
+[/^As of (.*)$/,function(m){return 'Tareekh: '+trs(m[1])}],
+[/^Listing, (.*)$/,function(m){return 'Listing, '+trs(m[1])}],
+[/^(.+) \(cheapest\)$/,function(m){return m[1]+' (sab se sasta)'}],
+[/^Eid is in (\d+) days\. Order soon, delivery gets slow\.$/,function(m){return 'Eid mein '+m[1]+' din baqi hain. Jaldi order karein, delivery sust ho jati hai.'}],
+[/^(.+) is in (\d+) days\. If you can wait, prices may drop\.$/,function(m){return trs(m[1])+' mein '+m[2]+' din baqi. Ruk sakein to qeemat kam ho sakti hai.'}],
+[/^Theme: (.*)$/,function(m){return 'Theme: '+(THM[m[1]]||m[1])}],
+[/^Heard: (.*)$/,function(m){return 'Suna: '+m[1]}],
+[/^Last run: (.*?)\. (.*)$/,function(m){var t=m[2].replace('All active brands updated.','Tamam active brands update ho gaye.').replace(/^(\d+) of (\d+) brands need attention\.$/,'$2 mein se $1 brands ko tawajjo chahiye.');return 'Aakhri run: '+m[1]+'. '+t}]
+];
+function trc(c){if(UR.hasOwnProperty(c))return UR[c];
+  for(var i=0;i<URX.length;i++){var mm=c.match(URX[i][0]);if(mm)return URX[i][1](mm)}
+  if(c.indexOf(' · ')>-1||c.indexOf(', ')>-1){var ps=c.split(/( · |, )/),ch=0;for(var k=0;k<ps.length;k+=2){var t2=trc(ps[k]);if(t2!==ps[k])ch=1;ps[k]=t2}if(ch)return ps.join('')}
+  return c}
+function trs(s){if(S.lang!=='ur'||!s)return s;var m=String(s).match(/^(\s*)([\s\S]*?)(\s*)$/);if(!m[2])return s;var c=m[2],suf='',q=c.match(/\s*·$/);if(q){suf=q[0];c=c.slice(0,c.length-suf.length)}return m[1]+trc(c)+suf+m[3]}
+function tx(){var L=S.lang==='ur',w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null,false),n,list=[];
+  while(n=w.nextNode())list.push(n);
+  list.forEach(function(n){var p=n.parentNode;if(!p)return;var tg=p.tagName;if(tg==='SCRIPT'||tg==='STYLE'||tg==='TEXTAREA'||(p.closest&&p.closest('[data-nt]')))return;
+    if(tg==='OPTION'&&!p.hasAttribute('value'))return;
+    if(n._o===undefined){if(!L)return;n._o=n.nodeValue}
+    var v=L?trs(n._o):n._o;if(n.nodeValue!==v)n.nodeValue=v});
+  var as=document.querySelectorAll('[placeholder],[aria-label]');
+  for(var i=0;i<as.length;i++){['placeholder','aria-label'].forEach(function(a){var el=as[i];if(!el.hasAttribute(a))return;var k='_o_'+a;if(el[k]===undefined){if(!L)return;el[k]=el.getAttribute(a)}
+    var v=L?trc('@'+el[k]).replace(/^@/,''):el[k];if(el.getAttribute(a)!==v)el.setAttribute(a,v)})}
+  var lb=$('lng');if(lb)lb.textContent=L?'En':'Ur'}
+function arts(){return ART.concat(S.art)}
+function pkey(p){return (p[6]||p[0])+'|'+p[1]}
+function isNew(p){return !!NEWD&&p[11]===NEWD}
+function vpct(p){return p[13]==='f'?0:pct(p)}
+function vtag(p){var v=p[13],n=esc(p[14]||'');
+  if(v==='r')return '<span class="t y">Real deal'+(n?': '+n:'')+'</span>';
+  if(v==='f')return '<span class="t bad">Discount looks inflated'+(n?': '+n:'')+'</span>';
+  if(v==='o')return '<span class="t">'+(n||'Price unchanged')+'</span>';
+  if(v==='t'&&p[4]>p[3])return '<span class="t">Discount not verified yet'+(n?' ('+n+')':'')+'</span>';
+  return ''}
+function pct(p){return p[4]>p[3]?(1-p[3]/p[4]):0}
+function allP(){return (LST.length?LST:PROD).concat(S.pr.map(function(p,i){return [p.b,p.n,p.a,p.p,p.w,p.d,p.u,p.f||0,1,i]}))}
+function products(){
+  var q=$('q').value.trim().toLowerCase();
+  var L=allP().filter(function(p){var s=S.b[p[0]];return (!pa||p[2]===pa)&&(!pbr||p[0]===pbr)&&(!pf.fav||S.fav[pkey(p)])&&(!pf.sale||p[4]>p[3])&&(!pf.real||p[13]==='r')&&(!pf.cod||s.cod==='yes'||s.cod==='usual')&&(!pmin||p[3]>=pmin)&&(!pmax||p[3]<=pmax)&&(!q||(p[1]+' '+find(p[0])[1]).toLowerCase().indexOf(q)>-1)}).sort(function(a,b){
+    if(psort==='high')return b[3]-a[3];
+    if(psort==='deal')return vpct(b)-vpct(a)||a[3]-b[3];
+    if(psort==='new')return (isNew(b)-isNew(a))||a[3]-b[3];
+    if(psort==='az')return a[1].localeCompare(b[1]);
+    return a[3]-b[3]});
+  var h=cpanel()+'<div class="note">Prices were copied from brand pages and price listings on the dates shown. They change often, so open the page to confirm before you buy.</div><div class="card"><label for="pa">Article</label><select id="pa"><option value="">All articles</option>'+arts().map(function(a){return '<option value="'+esc(a)+'"'+(a===pa?' selected':'')+'>'+esc(a)+'</option>'}).join('')+'</select></div>';
+  h+='<div class="card"><label for="pbr">Brand</label><select id="pbr"><option value="">All brands</option>'+BR.map(function(b){return '<option value="'+b[0]+'"'+(b[0]===pbr?' selected':'')+'>'+esc(b[1])+'</option>'}).join('')+'</select><div class="cats" style="margin-top:6px">'+L.length+' products'+(LDATE?', updated '+esc(LDATE):' (small sample, run the scraper for the full list)')+'</div></div>';
+  h+='<div class="card"><label for="ps">Sort by</label><select id="ps">'+[['low','Lowest price'],['high','Highest price'],['deal','Best deals (biggest % off)'],['new','New in'],['az','A to Z']].map(function(o){return '<option value="'+o[0]+'"'+(o[0]===psort?' selected':'')+'>'+o[1]+'</option>'}).join('')+'</select><div class="chips">'+[['fav','\u2665 Favorites'],['sale','On sale'],['cod','COD only'],['real','Real deals']].map(function(o){return '<button data-pf="'+o[0]+'" class="'+(pf[o[0]]?'on':'')+'">'+o[1]+'</button>'}).join('')+'</div><div class="row2" style="margin-top:8px"><div><label for="pmin">Min price (Rs)</label><input id="pmin" type="number" min="0" inputmode="numeric" value="'+(pmin||'')+'"></div><div><label for="pmax">Max price (Rs)</label><input id="pmax" type="number" min="0" inputmode="numeric" value="'+(pmax||'')+'"></div></div></div>';
+  if(!L.length)h+='<div class="empty">'+(pf.fav&&!Object.keys(S.fav).length?'No favorites yet. Tap the heart on a product to save it.':'No products match. Try another article, brand or filter.')+'</div>';
+  L.slice(0,lim).forEach(function(p){var s=S.b[p[0]],b=find(p[0]);
+    h+='<div class="card"><div class="top">'+(p[10]&&/^https?:\/\//i.test(p[10])?'<img class="ph" loading="lazy" referrerpolicy="no-referrer" alt="" src="'+esc(p[10])+'">':'')+'<div style="flex:1;min-width:0"><div class="nm hd">'+esc(p[1])+'</div><div class="cats">'+esc(b[1])+' · '+esc(p[2])+'</div></div><div><div class="big">'+rs(p[3])+'</div><button class="fv" data-k="'+esc(pkey(p))+'" aria-label="Favorite">'+(S.fav[pkey(p)]?'\u2665':'\u2661')+'</button></div></div><div class="tags">'+vtag(p)+(isNew(p)?'<span class="t y">New in</span>':'')+(p[4]>p[3]?'<span class="t s">'+(p[13]==='f'?'Claimed ':'')+Math.round((1-p[3]/p[4])*100)+'% off, was '+rs(p[4])+'</span>':'')+'<span class="t">As of '+esc(p[5])+'</span>'+(p[7]?'<span class="t">Delivery '+rs(p[7])+'</span>':'')+(s.fd==='yes'?'<span class="t y">Free delivery</span>':s.fd==='cond'?'<span class="t y">Free delivery '+esc(s.fdText)+'</span>':'')+(s.cod==='yes'?'<span class="t y">COD confirmed</span>':s.cod==='usual'?'<span class="t">COD usually offered</span>':'')+'</div>'+('<div class="acts">'+(p[6]?'<a class="opn" data-k="'+esc(pkey(p))+'" href="'+esc(p[6])+'" target="_blank" rel="noopener noreferrer">Open page</a>':'')+'<button class="cm" data-k="'+esc(pkey(p))+'">'+(cm.indexOf(pkey(p))>-1?'Picked':'Compare')+'</button><a href="https://wa.me/?text='+encodeURIComponent(find(p[0])[1]+' - '+p[1]+': '+rs(p[3])+(p[6]?' '+p[6]:''))+'" target="_blank" rel="noopener noreferrer">Share</a></div>')+(p[8]?'<div class="sale"><button class="rmx" data-i="'+p[9]+'">Remove</button></div>':'')+'</div>'});
+  if(L.length>lim)h+='<button class="pri" id="more" style="width:100%;margin-top:10px">Show more</button>';
+  h+='<div class="card"><div class="nm hd">Add a product</div><div class="ed"><div><label for="xb">Brand</label><select id="xb">'+BR.map(function(b){return '<option value="'+b[0]+'">'+esc(b[1])+'</option>'}).join('')+'</select></div><div><label for="xn">Product name</label><input id="xn"></div><div><label for="xa">Article</label><select id="xa">'+arts().map(function(a){return '<option value="'+esc(a)+'">'+esc(a)+'</option>'}).join('')+'</select></div><div class="row2"><div><label for="xp">Price (Rs)</label><input id="xp" type="number" min="0" inputmode="numeric"></div><div><label for="xw">Old price (optional)</label><input id="xw" type="number" min="0" inputmode="numeric"></div></div><div><label for="xu">Product link (optional)</label><input id="xu" type="url" placeholder="https://"></div><button class="pri" id="addX">Save product</button></div></div>';
+  return h}
+function compare(){
+  var m={};allP().filter(function(p){return p[2]===art}).forEach(function(p){var c=m[p[0]];if(!c||p[3]+p[7]<c.price+c.fee)m[p[0]]={id:p[0],price:p[3],fee:p[7],src:1,asOf:p[5]}});
+  (S.p[art]||[]).forEach(function(x){m[x.id]={id:x.id,fee:Number(x.fee)||0,price:Number(x.price)||0}});
+  var list=Object.keys(m).map(function(k){return m[k]}).sort(function(a,b){return a.price+a.fee-b.price-b.fee});
+  CT=art+'\n'+list.map(function(x){return find(x.id)[1]+': '+rs(x.price+x.fee)}).join('\n');
+  var h='<div class="card"><label for="art">Article</label><select id="art">'+arts().map(function(a){return '<option value="'+esc(a)+'"'+(a===art?' selected':'')+'>'+esc(a)+'</option>'}).join('')+'</select>'+
+  '<div class="row2" style="margin-top:8px"><input id="na" placeholder="Add another article" aria-label="New article name"><button id="addA">Add article</button></div></div>';
+  h+='<div class="card"><div class="nm hd">'+esc(art)+'</div>';
+  if(!list.length)h+='<div class="empty">No prices yet. Add what each brand charges for this article below.</div>';
+  list.forEach(function(x,i){var s=S.b[x.id],b=find(x.id);
+    h+='<div class="cmpr'+(i===0&&list.length>1?' best':'')+'" data-id="'+x.id+'"><div><div class="nm">'+esc(b[1])+(i===0&&list.length>1?' (cheapest)':'')+'</div><div class="cats">'+(x.src?'Listing, '+esc(x.asOf)+' · ':'')+(s.sale.on?'On sale · ':'')+(s.fd==='yes'?'Free delivery · ':x.fee?'Delivery '+rs(x.fee)+' · ':'')+(s.cod==='yes'||s.cod==='usual'?'COD':'No COD info')+'</div></div><div class="big">'+rs(x.price+x.fee)+'</div>'+(x.src?'<span></span>':'<button class="rmp" aria-label="Remove price">×</button>')+'</div>'});
+  h+=(list.length?'<div class="acts"><button id="cpy">Copy as text</button></div>':'')+'</div><div class="card"><div class="nm hd">Add a price</div><div class="ed"><div><label for="pb">Brand</label><select id="pb">'+BR.map(function(b){return '<option value="'+b[0]+'">'+esc(b[1])+'</option>'}).join('')+'</select></div>'+
+  '<div class="row2"><div><label for="pp">Price (Rs)</label><input id="pp" type="number" min="0" inputmode="numeric"></div><div><label for="pf">Delivery fee (Rs)</label><input id="pf" type="number" min="0" inputmode="numeric" placeholder="0 if free"></div></div>'+
+  '<button class="pri" id="addP">Save price</button></div><div class="note">Totals include delivery, so the cheapest result is what you actually pay. Saving a price for a brand again replaces the old one.</div></div>';
+  return h}
+function render(){
+  var hd=tab==='compare'||tab==='more'||tab==='home',hp=hd||tab==='products';$('q').style.display=hd?'none':'';$('cats').style.display=hp?'none':'';$('flt').style.display=hp?'none':'';
+  chips();var h='';CN=cnts();
+  if(tab==='brands'){
+    var rows=BR.filter(pass).sort(pinsort);
+    h=(S.tipOff?'':TIPS)+calcCard()+'<div class="note">Sales, delivery and COD change often. Tags marked “usually” or “unsure” are not confirmed. Tap Edit on a brand to correct them.</div>'+(rows.length?rows.map(card).join(''):'<div class="empty">No brands match these filters.</div>')}
+  else if(tab==='sales'){
+    var on=BR.filter(function(b){return S.b[b[0]].sale.on&&pass(b)}).sort(pinsort);
+    h=(on.length?on.map(card).join(''):'<div class="empty">No sales marked. Open a brand under Brands, set it to On sale and add the details.</div>')}
+  else if(tab==='home')h=home();else if(tab==='products')h=products();else if(tab==='more')h=more();else h=compare();
+  $('view').innerHTML=h;
+  [].forEach.call(document.querySelectorAll('nav button'),function(b){b.classList.toggle('on',b.dataset.t===tab)});tx()}
+document.querySelector('nav').addEventListener('click',function(e){if(e.target.dataset.t){tab=e.target.dataset.t;window.scrollTo(0,0);render()}});
+$('q').addEventListener('input',function(){lim=50;render()});
+$('cats').addEventListener('click',function(e){if(e.target.dataset.c!==undefined){cat=e.target.dataset.c;render()}});
+$('flt').addEventListener('click',function(e){var f=e.target.dataset.f;if(f){fl[f]=fl[f]?0:1;render()}});
+$('view').addEventListener('click',function(e){
+  var c=e.target.closest('.card'),id=c&&c.dataset.id;
+  if(e.target.classList.contains('ed-t')&&id){open=open===id?'':id;render()}
+  else if(e.target.id==='addX'){var xp=parseFloat($('xp').value),xn=$('xn').value.trim();if(!(xp>0)||!xn){toast('Enter a name and price');return}var xu=$('xu').value.trim();S.pr.push({b:$('xb').value,n:xn,a:$('xa').value,p:xp,w:parseFloat($('xw').value)||0,u:/^https?:\/\//i.test(xu)?xu:'',d:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})});save();render();toast('Product saved')}
+  else if(e.target.classList.contains('rmx')){S.pr.splice(Number(e.target.dataset.i),1);save();render()}
+  else if(e.target.dataset.pf){var pk=e.target.dataset.pf;pf[pk]=pf[pk]?0:1;lim=50;render()}
+  else if(e.target.classList.contains('fv')){var fk=e.target.dataset.k;if(S.fav[fk])delete S.fav[fk];else S.fav[fk]=favPrice(fk);save();render()}
+  else if(e.target.id==='gopen'){gf.open=gf.open?0:1;render()}
+  else if(e.target.dataset.gw){gf.who=gf.who===e.target.dataset.gw?'':e.target.dataset.gw;render()}
+  else if(e.target.dataset.go){gf.occ=gf.occ===e.target.dataset.go?'':e.target.dataset.go;render()}
+  else if(e.target.hasAttribute('data-gb')){gf.b=Number(e.target.dataset.gb)||0;render()}
+  else if(e.target.id==='sgo'){hm.q=$('sq').value.trim();hm.n=5;render()}
+  else if(e.target.id==='mic'){listen()}
+  else if(e.target.id==='sclr'){e.preventDefault();hm.q='';render()}
+  else if(e.target.id==='dig'){copy(digest())}
+  else if(e.target.classList.contains('sc')){var sk=e.target.dataset.k,sp=allP().filter(function(x){return pkey(x)===sk})[0];if(sp)makeCard(sp)}
+  else if(e.target.dataset.oc){hm.occ=e.target.dataset.oc;hm.art='';hm.n=5;render()}
+  else if(e.target.dataset.ha!==undefined&&e.target.hasAttribute('data-ha')){hm.art=e.target.dataset.ha;hm.n=5;render()}
+  else if(e.target.hasAttribute('data-hb')){S.hb=Number(e.target.dataset.hb)||0;save();hm.n=5;render()}
+  else if(e.target.dataset.hm){hm.mode=e.target.dataset.hm;hm.n=5;render()}
+  else if(e.target.id==='hmore'){hm.n+=5;render()}
+  else if(e.target.classList.contains('cm')){var ck=e.target.dataset.k,ci=cm.indexOf(ck);if(ci>-1)cm.splice(ci,1);else{cm.push(ck);if(cm.length>2)cm.shift()}render()}
+  else if(e.target.id==='cpy2'){copy(CT2)}
+  else if(e.target.id==='clr2'){cm=[];render()}
+  else if(e.target.id==='cpy'){copy(CT)}
+  else if(e.target.id==='tipx'){S.tipOff=1;save();render()}
+  else if(e.target.id==='exp'){$('bk').value=JSON.stringify(S);$('bk').select();toast('Backup text ready to copy')}
+  else if(e.target.id==='imp'){try{var dd=JSON.parse($('bk').value);if(!dd||!dd.b)throw 0;S=dd;save();location.reload()}catch(x){toast('That text is not a valid backup')}}
+  else if(e.target.classList.contains('pn')){var pid=e.target.closest('.card').dataset.id;if(S.pin[pid])delete S.pin[pid];else S.pin[pid]=1;save();render()}
+  else if(e.target.classList.contains('opn')){var rk=e.target.dataset.k;if(rk){S.rv=[rk].concat(S.rv.filter(function(x){return x!==rk})).slice(0,10);save()}}
+  else if(e.target.id==='more'){lim+=50;render()}
+  else if(e.target.id==='addA'){var n=$('na').value.trim();if(!n)return;if(arts().indexOf(n)<0){S.art.push(n);save()}art=n;render();toast('Article added')}
+  else if(e.target.id==='addP'){var p=parseFloat($('pp').value);if(!(p>0)){toast('Enter a price first');return}
+    var id2=$('pb').value;S.p[art]=(S.p[art]||[]).filter(function(x){return x.id!==id2});S.p[art].push({id:id2,price:p,fee:parseFloat($('pf').value)||0});save();render();toast('Price saved')}
+  else if(e.target.classList.contains('rmp')){var rid=e.target.closest('.cmpr').dataset.id;S.p[art]=S.p[art].filter(function(x){return x.id!==rid});save();render()}});
+$('view').addEventListener('change',function(e){
+  if(e.target.id==='gsz'){gf.size=e.target.value;render();return}
+  if(e.target.id==='gsh'){gf.shoe=e.target.value;render();return}
+  if(e.target.id==='sq'){hm.q=e.target.value.trim();hm.n=5;render();return}
+  if(e.target.id==='hsz'){S.size=e.target.value;save();render();return}
+  if(e.target.id==='hsh'){S.shoe=e.target.value;save();render();return}
+  if(e.target.id==='calc'){calc=Number(e.target.value)||0;render();return}
+  if(e.target.id==='pmin'||e.target.id==='pmax'){if(e.target.id==='pmin')pmin=Number(e.target.value)||0;else pmax=Number(e.target.value)||0;lim=50;render();return}
+  if(e.target.id==='ps'){psort=e.target.value;lim=50;render();return}
+  if(e.target.id==='pbr'){pbr=e.target.value;lim=50;render();return}
+  if(e.target.id==='pa'){pa=e.target.value;lim=50;render();return}
+  if(e.target.id==='art'){art=e.target.value;render();return}
+  var c=e.target.closest('.card'),id=c&&c.dataset.id,k=e.target.dataset.k;if(!id||!k)return;var s=S.b[id];
+  if(k==='saleon')s.sale.on=e.target.value==='1';else if(k==='saleend')s.sale.end=e.target.value;else if(k==='saletext')s.sale.text=e.target.value.trim();
+  else if(k==='fd')s.fd=e.target.value;else if(k==='fdtext')s.fdText=e.target.value.trim();else if(k==='cod')s.cod=e.target.value;
+  save();render();toast('Saved')});
+render();
+function loadListings(manual){try{fetch('listings.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.items&&d.items.length){LDATE=d.updated||'';LISO=d.updated_iso||'';LST=d.items.filter(function(i){return find(i[0])}).map(function(i){return [i[0],i[1],i[2],i[3],i[4]||0,LDATE,i[5],0,0,0,i[6]||'',i[7]||'',i[8]||[],i[9]||'',i[10]||'']});var ds={};LST.forEach(function(p){if(p[11])ds[p[11]]=1});var dk=Object.keys(ds).sort();NEWD=(dk.length>1&&dk[dk.length-1]===d.updated_iso)?d.updated_iso:'';render();if(manual)toast('Listings refreshed')}else if(manual)toast('No listings found')}).catch(function(){if(manual)toast('Could not refresh')})}catch(e){}}
+function loadReport(){try{fetch('report.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.brands){RPT=d;render()}}).catch(function(){})}catch(e){}}
+loadListings();loadReport();applyTheme();document.documentElement.lang=S.lang==='ur'?'ur-Latn':'en';
+$('thm').addEventListener('click',function(){var o=['','light','dark'],n=(o.indexOf(S.theme||'')+1)%3;S.theme=o[n];save();applyTheme();toast('Theme: '+['Auto','Light','Dark'][n])});
+$('lng').addEventListener('click',function(){S.lang=S.lang==='ur'?'':'ur';save();document.documentElement.lang=S.lang==='ur'?'ur-Latn':'en';render();toast(S.lang==='ur'?'Ab Roman Urdu mein hai':'English on')});
+var ty=-1;document.addEventListener('touchstart',function(e){ty=window.scrollY===0?e.touches[0].clientY:-1},{passive:true});
+document.addEventListener('touchend',function(e){if(ty>=0&&e.changedTouches[0].clientY-ty>110){toast('Refreshing…');loadListings(true)}ty=-1},{passive:true});
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+})();
+</script>
+</body>
+</html>
